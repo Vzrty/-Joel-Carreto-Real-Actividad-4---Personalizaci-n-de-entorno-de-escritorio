@@ -188,7 +188,7 @@ bindsym $mod+r mode "resize"
 #bar {
 #        status_command i3status
 #}
-exec_always --no-startup-id /home/joel/.config/polybar/launch.sh --forest
+exec_always --no-startup-id ~/.config/polybar/launch.sh --forest
 bindsym $mod+d exec --no-startup-id rofi -show drun -theme ~/.config/rofi/launcher.rasi
 exec_always --no-startup-id feh --bg-fill ~/Descargas/windows-10-stock-hd-cells-glowing-dark-22-09-2024-1727068449-hd-wallpaper.jpeg
 
